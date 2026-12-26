@@ -74,11 +74,11 @@ Versioning: root and every `packages/*/package.json` carry the same version
 (`/api/status` reads the root one; npm publishes `packages/runtime`). Bump them
 together, add the CHANGELOG section, then release: push tag `vX.Y.Z` (the
 `release.yml` workflow builds the GitHub Release from CHANGELOG) and run
-"Publish npm". Merging to `main` deploys the public demo.
+"Publish npm". Merging to `main` publishes the Docker image and deploys nothing.
 
-The public demo (https://hive.capybaralabs.tech) is a queen + bee-1 (Wikipedia)
-+ bee-2 (RSS) on Hetzner; the capybaralabs.tech `/hive` landing reads its
-`/api/stats`, `/api/status` and `/api/crawl`.
+The public demo (hive.capybaralabs.tech: a queen + two bees on Hetzner) was
+switched off on 2026-12-26 to stop maintaining that server. `hive-mcp` ≥ 0.3
+defaults to a local queen.
 
 What v0.9 added on top of v0.8 (all SHIPPED):
 - **Distribution**: published to npm — `@capybaralabs/hive` (full node via

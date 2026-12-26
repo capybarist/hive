@@ -12,9 +12,7 @@ the **shape** of the work (what we'd actually build).
 
 ## 0. Where we are
 
-**v1.5.0.** A public demo queen runs at
-[hive.capybaralabs.tech](https://hive.capybaralabs.tech) (Hetzner, fed by
-bee-1 Wikipedia and bee-2 news RSS, ~242 k signed fragments). The first
+**v1.5.0.** The public demo queen was switched off on 2026-12-26. The first
 commercial product on HIVE, [Acquis](https://acquislaw.com), runs a closed,
 signed EU-law corpus on direct mode.
 
